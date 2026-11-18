@@ -1,0 +1,17 @@
+[build]
+cmd = "go build -o ./tmp/main ./cmd/api/main.go"
+bin = "tmp/main"
+args_bin = []
+include_ext = ["go"]
+exclude_dir = ["assets", "tmp"]
+delay = 1000
+stop_on_error = true
+
+[log]
+time = true
+
+[color]
+main = "magenta"
+watcher = "cyan"
+build = "yellow"
+runner = "green"
