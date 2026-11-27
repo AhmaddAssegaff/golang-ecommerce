@@ -8,8 +8,8 @@ import (
 	"os/signal"
 	"time"
 
-	"go-be-clean/pkg/config"
-	"go-be-clean/pkg/constants"
+	"github.com/AhmaddAssegaff/golang-ecommerce.git/pkg/config"
+	"github.com/AhmaddAssegaff/golang-ecommerce.git/pkg/constants"
 
 	"github.com/gofiber/fiber/v3"
 	"github.com/jackc/pgx/v5/pgxpool"

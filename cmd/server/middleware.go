@@ -1,7 +1,7 @@
 package server
 
 import (
-	"go-be-clean/pkg/constants"
+	"github.com/AhmaddAssegaff/golang-ecommerce.git/pkg/constants"
 
 	"github.com/gofiber/fiber/v3"
 	"github.com/gofiber/fiber/v3/middleware/limiter"

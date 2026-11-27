@@ -1,8 +1,6 @@
 package server
 
-import (
-	"go-be-clean/internal/health"
-)
+import "github.com/AhmaddAssegaff/golang-ecommerce.git/internal/health"
 
 func (s *Server) SetupRoutes() {
 	api := s.App.Group("/api")
