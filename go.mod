@@ -1,4 +1,4 @@
-module go-be-clean
+module github.com/AhmaddAssegaff/golang-ecommerce.git
 
 go 1.26.0
 
