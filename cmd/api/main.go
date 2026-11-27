@@ -3,9 +3,9 @@ package main
 import (
 	"log"
 
-	"go-be-clean/cmd/server"
-	"go-be-clean/pkg/config"
-	"go-be-clean/pkg/database"
+	"github.com/AhmaddAssegaff/golang-ecommerce.git/cmd/server"
+	"github.com/AhmaddAssegaff/golang-ecommerce.git/pkg/config"
+	"github.com/AhmaddAssegaff/golang-ecommerce.git/pkg/database"
 )
 
 func main() {
